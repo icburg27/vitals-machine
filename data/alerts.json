@@ -1,8 +1,8 @@
 {
-  "asof": "2026-11-27",
+  "asof": "2026-12-04",
   "alerts": [
-    "T1 vorticity 0.971 > 0.92 - migration complete; river dissolving into rotation",
-    "T2 DISEASE SIGNATURE: eff_dim < 75% of trailing max for 3 consecutive readings (now 6.57) - the 2007 pattern"
+    "T1 vorticity 0.93 > 0.92 - migration complete; river dissolving into rotation",
+    "T2 DISEASE SIGNATURE: eff_dim < 75% of trailing max for 3 consecutive readings (now 6.58) - the 2007 pattern"
   ],
   "notes": []
 }
