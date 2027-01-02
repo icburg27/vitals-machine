@@ -1,21 +1,21 @@
 {
-  "asof": "2026-12-24",
-  "eff_dim": 6.18,
+  "asof": "2026-12-31",
+  "eff_dim": 6.17,
   "mean_corr": 0.214,
-  "separation": 1.31,
-  "vorticity": 0.943,
-  "vix": 14.82,
-  "pair_ratio": 1.2789,
+  "separation": 1.305,
+  "vorticity": 0.888,
+  "vix": 17.69,
+  "pair_ratio": 1.2672,
   "frontier_scores": {
-    "TSM": 0.825,
-    "VRT": 0.772,
-    "AVGO": 0.775,
-    "ETN": 0.802,
-    "SMCI": 0.735,
-    "ANET": 0.758,
-    "VST": 0.6,
-    "CEG": 0.579,
-    "NVDA": 0.513,
-    "AMD": 0.604
+    "TSM": 0.827,
+    "VRT": 0.764,
+    "AVGO": 0.782,
+    "ETN": 0.798,
+    "SMCI": 0.724,
+    "ANET": 0.755,
+    "VST": 0.612,
+    "CEG": 0.612,
+    "NVDA": 0.506,
+    "AMD": 0.598
   }
 }
